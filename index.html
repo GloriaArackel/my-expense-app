@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Expense Tracker</title>
+    <style>
+
+      /* CSS goes here — this controls how things LOOK */
+
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f5f5f5;
+        padding: 30px;
+      }
+
+      h1 {
+        color: #1a1a1a;
+      }
+
+      table {
+        width: 100%;
+        background: white;
+        border-collapse: collapse;
+        border-radius: 8px;
+        overflow: hidden;
+      }
+
+      th {
+        background-color: #4f46e5;
+        color: white;
+        padding: 12px 16px;
+        text-align: left;
+      }
+
+      td {
+        padding: 12px 16px;
+        border-bottom: 1px solid #eee;
+      }
+
+      .total {
+        font-weight: bold;
+        color: #4f46e5;
+      }
+
+    </style>
+  </head>
+  <body>
+
+    <h1>Company Expenses</h1>
+
+    <table>
+      <tr>
+        <th>Date</th>
+        <th>Vendor</th>
+        <th>Category</th>
+        <th>Amount</th>
+      </tr>
+      <tr>
+        <td>12 Jun 2026</td>
+        <td>Reliance Fresh</td>
+        <td>Groceries</td>
+        <td>₹1,240</td>
+      </tr>
+      <tr>
+        <td>14 Jun 2026</td>
+        <td>BPCL Fuel</td>
+        <td>Travel</td>
+        <td>₹2,800</td>
+      </tr>
+      <tr>
+        <td>15 Jun 2026</td>
+        <td>Staples India</td>
+        <td>Office</td>
+        <td>₹560</td>
+      </tr>
+      <tr>
+        <td colspan="3" class="total">Total</td>
+        <td class="total">₹4,600</td>
+      </tr>
+    </table>
+
+  </body>
+</html>
